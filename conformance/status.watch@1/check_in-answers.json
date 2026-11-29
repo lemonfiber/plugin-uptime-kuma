@@ -1,5 +1,5 @@
 {
-  "recorded_from": "docker.io/louislam/uptime-kuma@sha256:917318f9d7be5257f43ba412c766a473be336eb451d70744f3b482d0c3997c0e",
+  "recorded_from": "docker.io/louislam/uptime-kuma@sha256:8e4b6bef96417ec98a35dc103c99cc64fc229a01e584e56d95d9004d2003c02a",
   "note": "A check-in of the heartbeat provisioned before it: the adapter finds the push monitor holding the tag and Uptime Kuma takes the push at that monitor's address.",
   "request": {"method": "POST", "path": "/lemonfiber/status.watch/v1/check_in", "accept": "application/json"},
   "response": {
