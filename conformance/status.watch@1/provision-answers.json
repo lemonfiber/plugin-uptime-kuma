@@ -1,5 +1,5 @@
 {
-  "recorded_from": "docker.io/louislam/uptime-kuma@sha256:8e4b6bef96417ec98a35dc103c99cc64fc229a01e584e56d95d9004d2003c02a",
+  "recorded_from": "docker.io/louislam/uptime-kuma@sha256:d4cc60d8f4f2b103425ae4206ddbb2f2cc8f01b3280c7b9f9b4f1a5dc9eb279e",
   "note": "The case's heartbeat, provisioned in a fresh Uptime Kuma: no monitor holds its tag, so a push monitor is made, named and tagged by it, and its id answered with nothing watched instead.",
   "request": {"method": "POST", "path": "/lemonfiber/status.watch/v1/provision", "accept": "application/json"},
   "response": {

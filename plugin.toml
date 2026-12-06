@@ -27,8 +27,8 @@ forms       = ["full"]
 id     = "uptime-kuma"
 name   = "Uptime Kuma"
 image  = "docker.io/louislam/uptime-kuma"
-digest = "sha256:8e4b6bef96417ec98a35dc103c99cc64fc229a01e584e56d95d9004d2003c02a"
-tag    = "2.5.12"
+digest = "sha256:d4cc60d8f4f2b103425ae4206ddbb2f2cc8f01b3280c7b9f9b4f1a5dc9eb279e"
+tag    = "2.5.13"
 port   = 3001
 # Admin, not household. It holds the credentials for every notification channel
 # it sends on, and it can be pointed at any address this machine can reach. That
