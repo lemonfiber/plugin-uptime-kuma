@@ -68,7 +68,7 @@ When you install, lemonfiber:
 5. Records Uptime Kuma as installed only when all of that holds. If anything
    fails, it puts back everything it wrote, and your machine is as it was.
 
-[Installing a plugin](https://docs.lemonfiber.app/plugins/installing-a-plugin/)
+[Installing a plugin](https://lemonfiber.app/docs/plugins/installing-a-plugin)
 explains each step in more detail. `lemonfiber plugin installed` lists what is
 installed, where each plugin came from, and how each of its services is reached.
 
