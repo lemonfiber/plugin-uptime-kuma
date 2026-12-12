@@ -12,7 +12,7 @@ schema_version = 1
 [plugin]
 id          = "uptime-kuma"
 name        = "Uptime Kuma"
-version     = "0.19.1"
+version     = "0.19.2"
 description = "Watches the things the stack depends on and tells you which one went, rather than that something did"
 without_it  = "You find out an indexer, a tracker or the connection itself is down from whatever stopped working because of it"
 upstream    = "https://github.com/louislam/uptime-kuma"
